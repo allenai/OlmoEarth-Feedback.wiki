@@ -3,7 +3,7 @@
 **New Features**
 
 * Ability to hide task map https://github.com/allenai/Earth-System-Feedback/issues/2
-* Update GEA tooling to create the project first 
+* Update Script used to load GEA data to create the project first 
 * Adds ability to order metadata tags 
 * Implement support for the ecosystem pixel classification fine-tuning
 * Adding task metadata to task page legend 
