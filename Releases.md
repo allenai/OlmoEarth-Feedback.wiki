@@ -1,0 +1,16 @@
+### 5 June, 2025
+
+**New Features**
+
+* Ability to hide task map https://github.com/allenai/Earth-System-Feedback/issues/2
+* Update GEA tooling to create the project first 
+* Adds ability to order metadata tags 
+* Implement support for the ecosystem pixel classification fine-tuning
+* Adding task metadata to task page legend 
+* Improved automated testing
+
+**Bug Fixes**
+
+* Hiding metadata save button if no metadata 
+* Default basemap can be configured by Ai2 Admin. https://github.com/allenai/Earth-System-Feedback/issues/12
+
