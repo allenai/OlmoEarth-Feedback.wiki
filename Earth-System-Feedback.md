@@ -1,4 +1,4 @@
-# Earth-System-Feedback
+
 Earth-System-Feedback is a repo to track and manage feedback about Ai2's Earth System. 
 
 Thank you for using Ai2's Earth System. We appreciate your feedback and love to hear what you like about the Studio as well as how we can make it better for everyone! 
