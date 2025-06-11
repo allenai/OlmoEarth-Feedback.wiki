@@ -1,5 +1,9 @@
 ### 10 June, 2025
 
+**New Features**
+
+* Analytics Feature (Beta). Annotation analytics.
+
 **Bug Fixes**
 
 * Prevent assigning duplicated metadata to a task 
