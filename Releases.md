@@ -1,3 +1,11 @@
+### 10 June, 2025
+
+**Bug Fixes**
+
+* Prevent assigning duplicated metadata to a task 
+* Remove nonworking option for 500 rows per page https://github.com/allenai/Earth-System-Feedback/issues/30
+* Projects are now sorted alphabetically by name 
+
 ### 5 June, 2025
 
 **New Features**
