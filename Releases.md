@@ -3,7 +3,7 @@
 **New Features**
 
 * Analytics Feature (Beta). Annotation analytics.
-* Command Center Dataset Aquistion Feature
+* Command Center Dataset Acquistion Feature
 
 **Bug Fixes**
 
