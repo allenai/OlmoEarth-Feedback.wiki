@@ -1,3 +1,32 @@
+### 17 June, 2025
+
+**New Features**
+
+* Filtering and sorting state is saved in the Project Tasks and My Queue sections, addressing the following issues:
+> * https://github.com/allenai/Earth-System-Feedback/issues/31
+> * https://github.com/allenai/Earth-System-Feedback/issues/19
+> * https://github.com/allenai/Earth-System-Feedback/issues/18
+> * https://github.com/allenai/Earth-System-Feedback/issues/16
+> * https://github.com/allenai/Earth-System-Feedback/issues/14
+> * https://github.com/allenai/Earth-System-Feedback/issues/11
+* Adding a new dataset now responds immediately and executes expensive work in the background
+* On tasks there is now a data view without a map that can be used for data entry when annotations are not displayable on a map - https://github.com/allenai/Earth-System-Feedback/issues/33
+* Project and dataset creation process is now documented for Global Ecosystem Atlas
+* Sentinel-2 imagery is now rendered using True Color Imagery by default
+
+**Bug Fixes**
+
+* The cookie widget is now hidden - https://github.com/allenai/Earth-System-Feedback/issues/43
+* Annotation areas are now displayed with a dotted red line and bounding boxes are now displayed with an orange solid line - https://github.com/allenai/Earth-System-Feedback/issues/34
+* Project renames are now reflected immediately
+* Toggling thumbs up/down now works
+* Linestrings are can now be visualized properly
+* Only one dataset acquisition can run at a time per project
+* Dataset status is now tracked more accurately and precisely
+* Acquiring Sentinel-1 imagery now works
+
+
+
 ### 10 June, 2025
 
 **New Features**
