@@ -1,3 +1,18 @@
+### 24 June, 2025
+
+**New Features**
+
+* Adding image slider to annotation images when there are multiple images. 
+* Updating Favicon to reflect Ai2 logo 
+* Ability to ingest Annotation Metadata fields from CSV for dataset creation 
+* Enforce limits on the maximum dataset size 
+
+**Bug Fixes**
+
+* Annotation tag save bug is fixed https://github.com/allenai/Earth-System-Feedback/issues/53
+* Shows a warning when loading a task too close to the poles to be rendered https://github.com/allenai/Earth-System-Feedback/issues/33
+* Task count is accurate when selecting My Tasks in Project Tasks table 
+
 ### 17 June, 2025
 
 **New Features**
