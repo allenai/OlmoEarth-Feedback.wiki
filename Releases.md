@@ -1,3 +1,21 @@
+### 2 July, 2025
+
+**New Features**
+
+* Adding Read only and default annotation metadata fields 
+* Update dataset UI to save user state when clicking between tabs
+* Allowing tabbing and typing in metadata fields https://github.com/allenai/Earth-System-Feedback/issues/13
+* Adding copy icon to copy coordinates https://github.com/allenai/Earth-System-Feedback/issues/37
+* Adds dataset csv upload validation
+
+**Bug Fixes**
+
+* Making sure metadata field is saved when updating
+* Making sure comment field displays
+* Reset polygon area on delete
+* Make dropdowns clearable https://github.com/allenai/Earth-System-Feedback/issues/59
+
+
 ### 24 June, 2025
 
 **New Features**
