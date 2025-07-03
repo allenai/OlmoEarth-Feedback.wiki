@@ -7,6 +7,10 @@
 * Allowing tabbing and typing in metadata fields https://github.com/allenai/Earth-System-Feedback/issues/13
 * Adding copy icon to copy coordinates https://github.com/allenai/Earth-System-Feedback/issues/37
 * Adds dataset csv upload validation
+* Use annotation time instead of current time for fine-tuning windows
+> * https://github.com/allenai/Earth-System-Feedback/issues/36
+> * https://github.com/allenai/Earth-System-Feedback/issues/61
+
 
 **Bug Fixes**
 
