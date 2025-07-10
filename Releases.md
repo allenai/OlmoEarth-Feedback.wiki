@@ -6,6 +6,7 @@
 * Configurable bounding box colors: https://github.com/allenai/Earth-System-Feedback/wiki/Releases/_edit
 
 
+
 ### 2 July, 2025
 
 **New Features**
