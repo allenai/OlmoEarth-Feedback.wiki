@@ -1,3 +1,11 @@
+### 10 July, 2025
+
+**New Features**
+
+* Increase max dataset samples to 10,000: https://github.com/allenai/Earth-System-Feedback/issues/66
+* Configurable bounding box colors: https://github.com/allenai/Earth-System-Feedback/wiki/Releases/_edit
+
+
 ### 2 July, 2025
 
 **New Features**
