@@ -1,3 +1,14 @@
+### 14 July, 2025
+
+**New Features**
+
+* Can create datasets with multiple data sources, imagery counts and time ranges: https://github.com/allenai/Earth-System-Feedback/issues/49
+
+**Bug Fixes**
+
+* Support tasks and images that cross the meridian
+
+
 ### 10 July, 2025
 
 **New Features**
