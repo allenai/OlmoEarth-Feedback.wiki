@@ -1,3 +1,17 @@
+### 22 July, 2025
+
+**New Features**
+
+* Optimize dataset area calculations: 
+* * dataset calculations have been sped up 
+* * dataset areas are not calculated when sources have not been requested 
+
+**Bug Fixes**
+
+* Metadata allowed values are now returned in sorted order: https://github.com/allenai/Earth-System-Feedback/issues/73
+
+
+
 ### 14 July, 2025
 
 **New Features**
