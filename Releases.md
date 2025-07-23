@@ -1,3 +1,8 @@
+### 23 July, 2025
+
+**New Features**
+Task ID is now available in the UI. https://github.com/allenai/Earth-System-Feedback/issues/72
+
 ### 22 July, 2025
 
 **New Features**
