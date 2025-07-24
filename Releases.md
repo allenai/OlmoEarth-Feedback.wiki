@@ -1,3 +1,11 @@
+### 24 July, 2025
+
+**Bug Fixes**
+
+* Reverted a change to the API that prevented editing of allowed values of metadata enums
+
+
+
 ### 23 July, 2025
 
 **New Features**
