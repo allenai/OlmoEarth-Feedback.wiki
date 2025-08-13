@@ -1,3 +1,13 @@
+### 11 Aug, 2025
+
+**Workflow Improvements**
+
+* Elimination of annotation 'tags'. All previous tags have been migrated to 'metadata field': 
+* * https://github.com/allenai/Earth-System-Feedback/issues/7
+* * https://github.com/allenai/Earth-System-Feedback/issues/25
+* * https://github.com/allenai/Earth-System-Feedback/issues/35
+* * https://github.com/allenai/Earth-System-Feedback/issues/46   
+
 ### 24 July, 2025
 
 **Bug Fixes**
