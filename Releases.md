@@ -1,3 +1,10 @@
+### 21 Aug, 2025 ###
+
+**Bug Fixes**
+
+* Fix tag group rename: https://github.com/allenai/Earth-System-Feedback/issues/83
+* Fix start/end time annotation display glitch
+
 ### 11 Aug, 2025
 
 **Workflow Improvements**
