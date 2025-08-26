@@ -1,3 +1,14 @@
+### 26 Aug, 2025 ###
+
+**New Features**
+
+* Added default ordering to basemaps and made them visible and configurable to Project Admins
+* Option to delete datasets. The confirmation dialog box now displays the name of thing to be deleted
+* Added a keyboard shortcut for saving annotations: https://github.com/allenai/Earth-System-Feedback/issues/85
+* Small UI updates to improve the look & feel of Studio.
+  
+
+
 ### 21 Aug, 2025 ###
 
 **Bug Fixes**
