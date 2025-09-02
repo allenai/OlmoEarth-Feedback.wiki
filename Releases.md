@@ -7,7 +7,7 @@
 
 **Optimizations**
 
-* Minor UI improvements
+* Minor UI updates to improve the look and feel of Studio
 
 ### 26 Aug, 2025 ###
 
