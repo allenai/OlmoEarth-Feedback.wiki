@@ -1,3 +1,14 @@
+### 2 Sep, 2025 ###
+
+**Bug Fixes**
+
+* Fix crash for task/image geometries that barely cross the antimeridian 
+* Allow clearing of optional tag group fields - https://github.com/allenai/Earth-System-Feedback/issues/88
+
+**Optimizations**
+
+* Minor UI improvements
+
 ### 26 Aug, 2025 ###
 
 **New Features**
