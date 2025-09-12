@@ -2,15 +2,13 @@
 
 **New Features**
 
-* Support GeoJSON dataset uploads
-* Support lines in dataset uploads
-* Paginating users
 * Bulk updating tasks - 
 - - https://github.com/allenai/Earth-System-Feedback/issues/70
 - - https://github.com/allenai/Earth-System-Feedback/issues/71
 * Move Command Center link to main navigation - https://github.com/allenai/Earth-System-Feedback/issues/89
-
-
+* Support GeoJSON dataset uploads
+* Support lines in dataset uploads
+* Paginating users
 
 
 
