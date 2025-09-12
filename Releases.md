@@ -1,9 +1,32 @@
+### 12 Sep, 2025 ###
+
+**New Features**
+
+* Support GeoJSON dataset uploads
+* Support lines in dataset uploads
+* Paginating users
+* Bulk updating tasks - 
+- - https://github.com/allenai/Earth-System-Feedback/issues/70
+- - https://github.com/allenai/Earth-System-Feedback/issues/71
+* Move Command Center link to main navigation - https://github.com/allenai/Earth-System-Feedback/issues/89
+
+
+
+
+
+**Optimizations**
+
+* Removed project users tab. Configuring users is now done exclusively in the All Users tab
+
+
+
 ### 2 Sep, 2025 ###
 
 **Bug Fixes**
 
 * Fix crash for task/image geometries that barely cross the antimeridian 
-* Allow clearing of optional tag group fields - https://github.com/allenai/Earth-System-Feedback/issues/88
+* Allow clearing of optional tag group fields  
+* * https://github.com/allenai/Earth-System-Feedback/issues/88
 
 **Optimizations**
 
