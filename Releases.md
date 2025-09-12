@@ -2,7 +2,7 @@
 
 **New Features**
 
-* Bulk updating tasks - 
+* Allow bulk updating of Project tasks - 
 - - https://github.com/allenai/Earth-System-Feedback/issues/70
 - - https://github.com/allenai/Earth-System-Feedback/issues/71
 * Move Command Center link to main navigation - https://github.com/allenai/Earth-System-Feedback/issues/89
