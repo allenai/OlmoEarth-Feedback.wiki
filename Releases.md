@@ -1,7 +1,7 @@
 ### 15 Sep, 2025 ###
 
 **Bug Fix**
-* Fixed an issue preventing projects from being assigned to users. 
+* Fixed an issue preventing projects from being assigned to users. - https://github.com/allenai/Earth-System-Feedback/issues/94
 * * To add users to projects, click the edit icon to activate the edit modal
 * * Use the drop-down to select the project
 * * To select multiple projects, hold the shift key down while clicking the projects
