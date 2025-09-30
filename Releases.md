@@ -1,3 +1,30 @@
+### 30 Sep, 2025 ###
+
+**New Features**
+* Rename Command center to Model studio
+
+**Bug Fixes**
+* Fixed an issue where the metadata group name was not being saved - https://github.com/allenai/Earth-System-Feedback/issues/95
+* Fixed an issue where the basemap layer was not updating when in grid view - https://github.com/allenai/Earth-System-Feedback/issues/98
+* Hide disabled users from dropdowns - https://github.com/allenai/Earth-System-Feedback/issues/90#issuecomment-3294053735
+* Fixed an issue where the Sentinel imagery selected was reverting to a different sentinel image - https://github.com/allenai/Earth-System-Feedback/issues/87
+* Fixed an issue preventing metadata boolean working correctly
+* Limit edit metadata UI to display names. This prevents users from attempting to edit metadata that cannot be updated.
+
+**Improvements / Optimizations**
+* Dataset creation improvements. Work to improve the creation of new datasets
+* Small UI style improvements
+* Added an icon to indicate when results are filtered
+* Improvements to reduce dataset generation time
+
+
+
+
+ 
+
+
+
+
 ### 15 Sep, 2025 ###
 
 **Bug Fix**
