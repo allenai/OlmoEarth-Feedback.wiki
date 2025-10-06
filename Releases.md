@@ -1,3 +1,26 @@
+### 6 Oct, 2025###
+
+**Rolling out OlmoEarth name**
+We're excited to share that Earth System is being renamed **OlmoEarth**! The name is changing to better align with Ai2's overall branding and we continue to actively develop the overall platform. Naming changes you'll notice:
+* New OlmoEarth logo
+* New url: https://olmoearth.allenai.org (https://earth-system-studio.allen.ai/ will redirect to the new URL)
+* Contact email: olmoearth@allenai.org 
+
+**Bug Fixes**
+* Fixed an issue where copying tags did not work
+* Use annotation times to define task times. (Helps to ensure tasks without dates are not created)
+* Consistent color picker
+* Fixed issues with minimap displaying Areas
+* Synchronized filter and manage column data
+* Make sure the My queue project filter correctly filters by name, not by ID
+
+**Optimizations**
+* Fix UI name inconsistencies
+* Update labels to consistently use sentence case
+
+
+
+
 ### 30 Sep, 2025 ###
 
 **New Features**
