@@ -1,4 +1,4 @@
-### 6 Oct, 2025###
+### 6 Oct, 2025 ###
 
 **Rolling out OlmoEarth name**
 We're excited to share that Earth System is being renamed **OlmoEarth**! The name is changing to better align with Ai2's overall branding and we continue to actively develop the overall platform. Naming changes you'll notice:
