@@ -3,7 +3,7 @@
 # Getting Started with OlmoEarth Studio
 ## Project Admin Guide ##
 
-##### Last updated: 7 Oct, 2025
+##### Last updated: 14 Oct, 2025
 
 
 
@@ -40,6 +40,7 @@ After signing in, you will see a sidebar containing the following items:
 | [My queue](#my-queue) | View all tasks assigned to you for annotation or review |
 | [My projects](#my-projects) | View all your projects; selecting a project will reveal the following project-specific items directly beneath here (indicated by **↳**) |
 | ↳ [Project tasks](#project-tasks) | Manage annotation tasks based on a single image tile |
+| ↳ [Datasets](#Datasets) | View all datasets and their creation status
 | ↳ [Project settings](#project-settings) | Configure views, user permissions, and project tags |
 | ↳ [Annotation tags](#build-annotation-form) | Create and edit the project’s annotation tags and metadata |
 | ↳ [Basemaps](#basemaps) | Configure map layers |
@@ -81,7 +82,6 @@ Select the type of label(s) for annotating or reviewing
 
 ### ➌ Toggles 
 
-- **Allow custom tags** \- allow users to create a custom tag for a task  
 - **Allow image annotations** \- allow users to upload an image to a task they are annotating or reviewing. For example, an image from the ground near the annotation area.   
 - **Enable point annotation bounding boxes** \- If **Point** label type has been selected, optional bounding boxes can be enabled to make it easier to locate the point.  
 
@@ -142,27 +142,35 @@ To set a new default basemap for your project:
 
 To add a new basemap, click Add Basemap to project and complete the fields.  
 
+# Create users 
+
+Use the **Create users** page to add and manage the people who can access your project(s).
+
+To add a new user, click  **＋** Add user and populate the associated fields. OlmoEarth Studio uses Google for authentication, so make sure the user you add has a Google or Google-managed email address.
+
+Assignable roles include:
+
+* **Project admin**: (your role)  
+* **User**: Can receive annotation tasks and review the work of other users. As a project admin, you can further fine-tune this role’s permissions in **Project settings**.
+
+---
+
+# Project tasks
+
+Upon selecting a project, you will be taken to **Project tasks**, where any tasks linked to the project will appear.
+
 
 # Build task dataset 
 
-## Model studio 
+##  Create an annotation task dataset 
 
-In the future, the **Model studio** will be the central workspace for generating, training, and deploying models. During this **OlmoEarth Platform preview period**, the only fully available feature in the Model studio is annotation task dataset creation. In this section, we’ll focus on creating an imagery dataset for users to annotate and label.   
-Note: It typically takes a few hours, but may take up to 24-hours to generate a task dataset. 
+Click **Build dataset**. Doing so will open a dialog which will prompt you to:
 
-To start, click Add dataset in the upper-right corner. Doing so will open a dialog which will prompt you to:
+###  
 
-### ➊ Create annotation tasks 
+### ➊ Select area 
 
-Toggle Create annotation tasks on to create a dataset with imagery to annotate.  See [[Project task > Add a task](https://github.com/allenai/OlmoEarth-Feedback/wiki/_new#--add-a-task)] for more information.
-
-### ➋ Select project
-
-Select the project that you want this dataset associated with.  
-
-### ➌ Select area 
-
-There are three options for selecting an area; two are for OlmoEarth to pull in data and the third to import your own data.
+There are three options for selecting an area; two are for OlmoEarth to pull in data and the third is to import your own data.
 
 #### OlmoEarth pulls in data 
 
@@ -188,7 +196,7 @@ There are three options for selecting an area; two are for OlmoEarth to pull in 
 2. Indicate the size of the buffer around annotations  
 3. [[Select data sources|https://github.com/allenai/OlmoEarth-Feedback/wiki/_new#-select-data-sources]]
 
-### ➍ Select data sources
+### ➋ Select data sources
 
 By default, all projects and tasks include OpenStreetMap and ESRI satellite composite imagery. Instructions to add other maps  in the [[Basemaps|https://github.com/allenai/OlmoEarth-Feedback/wiki/_new#basemaps]] section.
 
@@ -215,55 +223,44 @@ Indicate in *Count* the number of images from the timeframe you create with *Sta
 
 Note: Imagery may not always be available in all locations for any particular day*.*
 
-### ➎ Dataset name
+### ➌ Dataset name
 
 Make sure to fill in the *dataset name* field.
 
-### ➏ Review selections and acquire dataset
+### ➍ Review selections and acquire dataset
 
 Review all fields then click  Acquire dataset . This process may take minutes to several hours depending on the size of the dataset. 
 
-After the dataset is generated (*Status* set to “completed”), individual images/titles will populate as individual tasks in **Project tasks**.
+After the dataset is generated (*Status* set to “completed”), individual images/titles will populate as individual tasks in **Project tasks**. Note: it typically takes a few hours, but may take up to 24-hours to generate a task dataset. 
 
+# Datasets
 
-# Create users 
+Check Datasets in the sidebar navigation to view the status of the dataset creation
 
-Use the **Create users** page to add and manage the people who can access your project(s).
-
-To add a new user, click  **＋** Add user and populate the associated fields. OlmoEarth Studio uses Google for authentication, so make sure the user you add has a Google or Google-managed email address.
-
-Assignable roles include:
-
-* **Project admin**: (your role)  
-* **User**: Can receive annotation tasks and review the work of other users. As a project admin, you can further fine-tune this role’s permissions in **Project settings**.
-
----
 
 # Project tasks 
 
 Upon selecting a project, you will be taken to **Project tasks**, where any tasks linked to the project will appear. 
 
-### ➊  Add a task 
-
-Although you can add/create new tasks from this screen, the recommended workflow is to generate tasks via the [**Model studio**](#➊-create-annotation-tasks)**/Datasets workflow**. If the Create annotation tasks toggle is on, datasets created there will automatically generate a corresponding set of tasks, which then populate this page for assignment and tracking. 
+### ➋  Add a single task 
 
 To create a new task manually, click  Add task **＋**  in the top-right corner of the table and configure it in the dialog that appears. 
 
 To update, delete, or download a task, click the corresponding icon in the same row as the task you want to manage. 
 
-### ➋ Assign a task
+### ➌ Assign a task
 
 Click  Auto assign  to distribute tasks automatically. This will open a dialogue where you can specify how many annotation and review tasks each user should receive. 
 
 To assign tasks manually, find the task, double-click the *Annotator* or *Reviewer* field, and select a user from the dropdown. 
 
-### ➌ Update tasks
+### ➍ Update tasks
 
 To update tasks individually, click the pencil icon on the row of the task you want to update
 
 To update multiple tasks at once, tick the checkboxes next to the tasks you want to edit, or tick the checkbox in the top row to select all tasks. Click Bulk Actions  and select the field to edit. You may select a single value that will overwrite the current data. 
 
-### ➍ Download tasks
+### ➎ Download tasks
 
 To download a json file with the annotation data from any task, click the download icon on the row of the task you want to download. 
 
