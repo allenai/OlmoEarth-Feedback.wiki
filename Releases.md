@@ -1,3 +1,13 @@
+### 14 Oct, 2025 ###
+
+**Bug Fixes**
+* Fixed an issue where filtering on My project would only allow name filtering
+* Fixed an issue where annotation forms with read-only metadata or booleans with default values that had been saved as strings, would not save - https://github.com/allenai/OlmoEarth-Feedback/issues/102
+
+
+***
+
+
 ### 6 Oct, 2025 ###
 
 **Rolling out OlmoEarth name**  
@@ -21,7 +31,7 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 * Update labels to consistently use sentence case
 
 
-
+***
 
 ### 30 Sep, 2025 ###
 
@@ -43,7 +53,7 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 * Improvements to reduce dataset generation time
 
 
-
+***
 
  
 
@@ -58,6 +68,8 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 * * Use the drop-down to select the project
 * * To select multiple projects, hold the shift key down while clicking the projects
 * * Click Update
+
+***
 
 ### 12 Sep, 2025 ###
 
@@ -77,7 +89,7 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 
 * Removed project users tab. Configuring users is now done exclusively in the All Users tab
 
-
+***
 
 ### 2 Sep, 2025 ###
 
@@ -91,6 +103,8 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 
 * Minor UI updates to improve the look and feel of Studio
 
+***
+
 ### 26 Aug, 2025 ###
 
 **New Features**
@@ -100,6 +114,7 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 * Added a keyboard shortcut for saving annotations: https://github.com/allenai/Earth-System-Feedback/issues/85
 * Small UI updates to improve the look & feel of Studio.
   
+***
 
 
 ### 21 Aug, 2025 ###
@@ -108,6 +123,9 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 
 * Fix tag group rename: https://github.com/allenai/Earth-System-Feedback/issues/83
 * Fix start/end time annotation display glitch
+
+***
+
 
 ### 11 Aug, 2025
 
@@ -119,13 +137,16 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 * * https://github.com/allenai/Earth-System-Feedback/issues/35
 * * https://github.com/allenai/Earth-System-Feedback/issues/46   
 
+***
+
+
 ### 24 July, 2025
 
 **Bug Fixes**
 
 * Reverted a change to the API that prevented editing of allowed values of metadata enums
 
-
+***
 
 
 ### 23 July, 2025
@@ -133,6 +154,9 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 **New Features**
 
 * Task ID is now available in the UI. https://github.com/allenai/Earth-System-Feedback/issues/72
+
+***
+
 
 ### 22 July, 2025
 
@@ -146,7 +170,7 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 
 * Metadata allowed values are now returned in sorted order: https://github.com/allenai/Earth-System-Feedback/issues/73
 
-
+***
 
 ### 14 July, 2025
 
@@ -158,6 +182,7 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 
 * Support tasks and images that cross the meridian
 
+***
 
 ### 10 July, 2025
 
@@ -166,7 +191,7 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 * Increase max dataset samples to 10,000: https://github.com/allenai/Earth-System-Feedback/issues/66
 * Configurable bounding box colors: https://github.com/allenai/Earth-System-Feedback/wiki/Releases/_edit
 
-
+***
 
 ### 2 July, 2025
 
@@ -189,6 +214,7 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 * Reset polygon area on delete
 * Make dropdowns clearable https://github.com/allenai/Earth-System-Feedback/issues/59
 
+***
 
 ### 24 June, 2025
 
@@ -204,6 +230,8 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 * Annotation tag save bug is fixed https://github.com/allenai/Earth-System-Feedback/issues/53
 * Shows a warning when loading a task too close to the poles to be rendered https://github.com/allenai/Earth-System-Feedback/issues/33
 * Task count is accurate when selecting My Tasks in Project Tasks table 
+
+***
 
 ### 17 June, 2025
 
@@ -232,7 +260,7 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 * Dataset status is now tracked more accurately and precisely
 * Acquiring Sentinel-1 imagery now works
 
-
+***
 
 ### 10 June, 2025
 
@@ -246,6 +274,8 @@ We're excited to share that Earth System is being renamed **OlmoEarth**! The nam
 * Prevent assigning duplicated metadata to a task 
 * Remove nonworking option for 500 rows per page https://github.com/allenai/Earth-System-Feedback/issues/30
 * Projects are now sorted alphabetically by name 
+
+***
 
 ### 5 June, 2025
 
