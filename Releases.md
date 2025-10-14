@@ -3,6 +3,8 @@
 **Bug Fixes**
 * Fixed an issue where filtering on My project would only allow name filtering
 * Fixed an issue where annotation forms with read-only metadata or booleans with default values that had been saved as strings, would not save - https://github.com/allenai/OlmoEarth-Feedback/issues/102
+* Restrict valid internal tag, tag group, and annotation metadata field names to alphanumerics, underscores, and dashes
+
 
 
 ***
