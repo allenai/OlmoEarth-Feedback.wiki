@@ -1,4 +1,4 @@
-### 27 Oct, 2025###
+### 27 Oct, 2025 ###
 
 **New Feature**
 * New landing screen
