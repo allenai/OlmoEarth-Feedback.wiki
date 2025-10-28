@@ -1,3 +1,15 @@
+### 27 Oct, 2025###
+
+**New Feature**
+* New landing screen
+
+**Improvements / Optimizations**
+* Updated annotation view with collapsable Time series and updated Grid view
+* Multiple style improvements for consistent branding
+
+
+
+
 ### 14 Oct, 2025 ###
 
 **Bug Fixes**
