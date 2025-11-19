@@ -3,25 +3,28 @@
 # Getting Started with OlmoEarth Studio
 ## Project Admin Guide ##
 
-##### Last updated: 14 Oct, 2025
+##### Last updated: 18 Nov, 2025
 
 
 
 Welcome to **OlmoEarth (OE) Studio**\!
 
-In this guide, you’ll learn how to navigate OE Studio as a **Project admin**. 
+In this guide, you’ll learn how to navigate OE Studio as an **Admin**. 
 
-Project admins can:
+Admins can:
 
 * Create and manage projects and their tasks  
 * Add **users** and assign them annotation and review tasks  
 * Access all functions related to annotation 
+* View analytics
 
 Before you begin, please ensure your OlmoEarth Studio account is active — you’ll receive an email confirming your access. To sign in, follow these steps: 
 
 1. Go to [https://olmoearth.allenai.org](https://olmoearth.allenai.org)  
-2. Click **My projects** to get started   
-3. Sign in using the Google account you provided in your platform access request.
+2. The initial OlmoEarth landing page shows some examples of maps created by our partners
+3. Click **Log in** in the upper right    
+4. Sign in using the Google account you provided in your platform access request.
+5. Once logged in, click OlmoEarth Studio button in the upper right
 
 This Getting Started Guide walks you through the annotation process for creating labeled data, using the following common steps: 
 
@@ -56,21 +59,20 @@ Further explanations of each sidebar item are in the sections that follow and li
 
 ## My projects 
 
-**My projects** display all projects within your organization. As a **Project Administrator**, you can manage any project and assign annotation or review tasks to users across all projects.
+**My projects** display all projects within your organization. As an **Administrator**, you can manage any project and assign annotation or review tasks to users across all projects.
 
 Click Add project **＋**  in the top-right corner to create a new project. Give the project a name and description, then save it.  
 
 
 # Project settings 
 
-Use the **Project settings** page to create a dataset for annotation tags, n annotation dataset, configure annotation work and user permissions.
+Use the **Project settings** page to configure annotaiton work and user permissions. 
 
 ### ➊ Default view
 
 Select the default view. Users can change the view in their annotation projects.  
-- **Timeline** \- Supports the display of available project imagery over time  
+- **TDetail** \- Annotation map is full screen and, if there are images they appear as a timeline that can be toggled to hide/display.  
 - **Grid** \- Displays project imagery in a grid view so images can be compared simultaneously  
-- **Fullscreen** \- Annotation map is full screen  
 - **Data** \- Displays available data for the individual annotation 
 
 ### ➋ Label type(s)
@@ -93,13 +95,16 @@ Specify what users can do with tasks in the project. Options are from most restr
 
 Add optional tags available for users to select while they annotate tasks. For example, tags like ‘skipped’ or ‘escalated’. These project tags display on the **Project tasks grid** in the Metadata column.  
 
+<img width="342" height="291" alt="Screenshot 2025-11-18 at 11 30 41 AM" src="https://github.com/user-attachments/assets/4901e108-b50a-4667-99e3-57b57905ed6d" />
+
+
 After making adjustments, click Update project settings to apply them.
 
 # Build annotation form  
 
 ## Annotation tags
 
-Here is where you build the form that the annotators will use for annotating data. Tags or metadata are required before data can be annotated. 
+Here is where you build the form that the annotators will use for annotating data. **Tags or metadata are required before data can be annotated.** 
 
 ### ➊ Metadata
 
@@ -122,35 +127,37 @@ Data types available for metadata:
 
 ### ➋ Tags 
 
-Create individual enums (tags)  that can be grouped together and shared across projects. For example, if you have a set of descriptors annotators will use across projects, creating a tag group allows you to share the set of enums with other projects. 
+Create individual enums (tags) that can be assigned to a tag group
 
-Editing the names and color of tags and removing or adding tags to groups is done here. 
+<img width="886" height="540" alt="Screenshot 2025-11-18 at 11 37 28 AM" src="https://github.com/user-attachments/assets/30a578b6-937c-4f54-b40f-9f6aa8f66cf4" />
 
-You also have the option to copy tags from another project.
 
 ### ➌ Tag groups 
 
-Create tag groups and view the enums that make-up the previously created tag groups. 
+Create tag groups and view the enums that make up the previously created tag groups. You can also copy tag groups from other projects to use in your new project. For example, if you have a set of descriptors annotators will use across projects, creating a tag group allows you to share the set of enums with other projects. 
+
+An empty Default tag group has been created for you. You can choose to populate it with specific tags, or create a new tag group.
 
 
 # Basemaps 
 
-To set a new default basemap for your project:
+Basemaps provide the geographic context for the annotation tasks. 
 
+To set a new default basemap for your project:
 1. Editing the current default basemap and uncheck the default box. Save your changes.  
 2. Edit the basemap you want to make the new default, check the default box and save.
 
-To add a new basemap, click Add Basemap to project and complete the fields.  
+To add a new basemap, click Add Basemap to project and complete the fields. In some instances you may need to have a subscription to a mapping service to use it as a basemap. 
 
-# Create users 
+# Accounts 
 
-Use the **Create users** page to add and manage the people who can access your project(s).
+Use the **Accounts** page to add and manage the people who can access your project(s).
 
 To add a new user, click  **＋** Add user and populate the associated fields. OlmoEarth Studio uses Google for authentication, so make sure the user you add has a Google or Google-managed email address.
 
 Assignable roles include:
 
-* **Project admin**: (your role)  
+* **Admin**: (your role)  
 * **User**: Can receive annotation tasks and review the work of other users. As a project admin, you can further fine-tune this role’s permissions in **Project settings**.
 
 ---
