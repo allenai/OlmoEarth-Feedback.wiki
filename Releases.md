@@ -1,3 +1,27 @@
+### 13 Nov, 2025##
+
+**Bug fix**
+
+* Fixed a bug where analytics were reported by organization instead of by project. 
+
+
+***
+
+
+### 4 Nov, 2025 ###
+
+**New Features**
+* OlmoEarth Viewer displays predictions of OlmoEarth fine-tuned models
+* Require users to agree to EULA and read Privacy policy
+* API and Studio documentation at [docs.olmoearth.allenai.org](https://docs.olmoearth.allenai.org) 
+
+**Improvements / Optimizations**
+* Multiple style improvements for consistent branding
+
+
+***
+
+
 ### 27 Oct, 2025 ###
 
 **New Feature**
