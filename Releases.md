@@ -4,7 +4,7 @@
 * Fixed an issue where 'select all' was not selecting all
 
 **Improvements / Optimizations**
-* Removed the crossfade for timeslider
+* Removed the crossfade for time line when viewing a map in the OlmoEarth Viewer
 
 ***
 
