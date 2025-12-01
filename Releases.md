@@ -1,4 +1,14 @@
-### 13 Nov, 2025##
+### 1 Dec, 2025 ###
+
+**Bug fix**
+* Fixed an issue where 'select all' was not selecting all
+
+**Improvements / Optimizations**
+* Removed the crossfade for timeslider
+
+***
+
+### 13 Nov, 2025 ###
 
 **Bug fix**
 
