@@ -1,3 +1,10 @@
+### 8 Dec, 2025 ###
+
+**Bug fix**
+* Fixed an issue where >1 basemap could be selected as the default
+
+***
+
 ### 1 Dec, 2025 ###
 
 **Bug fix**
