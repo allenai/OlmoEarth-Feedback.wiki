@@ -12,6 +12,7 @@
 
 **Improvements / Optimizations**
 * Removed the crossfade for time line when viewing a map in the OlmoEarth Viewer
+* Added a default background so navigating from Viewer to Studio displays the correct color.
 
 ***
 
