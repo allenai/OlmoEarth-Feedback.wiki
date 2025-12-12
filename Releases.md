@@ -1,3 +1,19 @@
+### 12 Dec, 2025 ###
+
+**Bug fix**
+* Addressed an issue where a user was in a logged out state and couldn't login. - https://github.com/allenai/OlmoEarth-Feedback/issues/134
+* Fixed an issue with some areas where previewing the area did not zoom into the area
+* Fixed an issue where the name of the area was not displayed in the dataset creation error and deleting modal
+
+**Improvements/Optimizations**
+* Change the column header in the My projects screen from Progress to Data labled
+
+
+**New documentation**
+* Added [Area Management to OlmoEarth API](https://docs.olmoearth.allenai.org/area-management)
+
+***
+
 ### 8 Dec, 2025 ###
 
 **Bug fix**
