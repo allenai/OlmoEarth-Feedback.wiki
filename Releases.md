@@ -1,3 +1,26 @@
+### 12 Jan, 2025 ###
+
+**Improvements/Optimizations**
+* Updated names to remove 'me' from Admin view. 
+* Add start/end to sample download since those are required fields
+* Replaced a large query with many JOINs to optimize and address a slowdown in performance
+* Cleanup API code
+
+
+
+**Bug fix**
+* Fixed a situation where a user could be assigned project admin rights
+* Restrict users to only see projects they're assigned to
+* Require tags to have a color
+* Only require data if the metadata fields are required
+
+
+***
+
+
+
+
+
 ### 12 Dec, 2025 ###
 
 **Bug fix**
